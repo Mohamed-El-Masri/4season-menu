@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار التجاوب - 4 Seasons Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+            direction: rtl;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .test-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            font-weight: 600;
+            opacity: 0.8;
+        }
+
+        .value {
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .breakpoint-indicator {
+            display: none;
+            background: #FFD700;
+            color: #8B4513;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .device-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* Mobile Small - 375px */
+        @media (max-width: 375px) {
+            .breakpoint-indicator.mobile-small { display: block; }
+            .device-icon::after { content: "📱"; }
+            h1 { font-size: 1.5rem; }
+        }
+
+        /* Mobile - 480px */
+        @media (min-width: 376px) and (max-width: 480px) {
+            .breakpoint-indicator.mobile { display: block; }
+            .device-icon::after { content: "📱"; }
+        }
+
+        /* Mobile Large - 640px */
+        @media (min-width: 481px) and (max-width: 640px) {
+            .breakpoint-indicator.mobile-large { display: block; }
+            .device-icon::after { content: "📱"; }
+        }
+
+        /* Tablet Small - 768px */
+        @media (min-width: 641px) and (max-width: 768px) {
+            .breakpoint-indicator.tablet-small { display: block; }
+            .device-icon::after { content: "📱"; }
+        }
+
+        /* Tablet - 1024px */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .breakpoint-indicator.tablet { display: block; }
+            .device-icon::after { content: "💻"; }
+        }
+
+        /* Desktop - 1200px+ */
+        @media (min-width: 1025px) {
+            .breakpoint-indicator.desktop { display: block; }
+            .device-icon::after { content: "🖥️"; }
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin-top: 20px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #8B4513;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .grid-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .grid-item:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🎯 اختبار التجاوب</h1>
+        
+        <div class="device-icon"></div>
+
+        <div class="breakpoint-indicator mobile-small">
+            📱 موبايل صغير جداً (≤375px)
+        </div>
+        <div class="breakpoint-indicator mobile">
+            📱 موبايل عادي (376-480px)
+        </div>
+        <div class="breakpoint-indicator mobile-large">
+            📱 موبايل كبير (481-640px)
+        </div>
+        <div class="breakpoint-indicator tablet-small">
+            📱 تابلت صغير (641-768px)
+        </div>
+        <div class="breakpoint-indicator tablet">
+            💻 تابلت (769-1024px)
+        </div>
+        <div class="breakpoint-indicator desktop">
+            🖥️ سطح المكتب (≥1025px)
+        </div>
+
+        <div class="info-box">
+            <div class="info-row">
+                <span class="label">عرض الشاشة:</span>
+                <span class="value" id="width">-</span>
+            </div>
+            <div class="info-row">
+                <span class="label">ارتفاع الشاشة:</span>
+                <span class="value" id="height">-</span>
+            </div>
+            <div class="info-row">
+                <span class="label">نسبة البكسل:</span>
+                <span class="value" id="dpr">-</span>
+            </div>
+            <div class="info-row">
+                <span class="label">اتجاه الشاشة:</span>
+                <span class="value" id="orientation">-</span>
+            </div>
+            <div class="info-row">
+                <span class="label">نوع اللمس:</span>
+                <span class="value" id="touch">-</span>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="grid-item">
+                <div style="font-size: 2rem; margin-bottom: 10px;">☕</div>
+                <div>القهوة</div>
+            </div>
+            <div class="grid-item">
+                <div style="font-size: 2rem; margin-bottom: 10px;">🥤</div>
+                <div>المشروبات</div>
+            </div>
+            <div class="grid-item">
+                <div style="font-size: 2rem; margin-bottom: 10px;">🍰</div>
+                <div>الحلويات</div>
+            </div>
+            <div class="grid-item">
+                <div style="font-size: 2rem; margin-bottom: 10px;">🎮</div>
+                <div>بلايستيشن</div>
+            </div>
+        </div>
+
+        <a href="/" class="btn">
+            ← العودة للموقع الرئيسي
+        </a>
+    </div>
+
+    <script>
+        function updateInfo() {
+            document.getElementById('width').textContent = window.innerWidth + 'px';
+            document.getElementById('height').textContent = window.innerHeight + 'px';
+            document.getElementById('dpr').textContent = window.devicePixelRatio.toFixed(2);
+            document.getElementById('orientation').textContent = 
+                window.innerWidth > window.innerHeight ? 'أفقي 🔄' : 'عمودي 📱';
+            document.getElementById('touch').textContent = 
+                'ontouchstart' in window ? 'شاشة لمس ✅' : 'ماوس وكيبورد ⌨️';
+        }
+
+        updateInfo();
+        window.addEventListener('resize', updateInfo);
+        window.addEventListener('orientationchange', updateInfo);
+    </script>
+</body>
+</html>

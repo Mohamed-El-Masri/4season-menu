@@ -1,0 +1,442 @@
+.footer {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+  color: white;
+  padding: var(--spacing-2xl) 0 var(--spacing-xl) 0;
+  margin-top: var(--spacing-2xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="10" cy="10" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="90" cy="20" r="1.5" fill="rgba(255,255,255,0.05)"/><circle cx="30" cy="70" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="80" cy="80" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="20" cy="50" r="1.2" fill="rgba(255,255,255,0.05)"/></svg>');
+  pointer-events: none;
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+  position: relative;
+  z-index: 1;
+}
+
+.footerSection h3,
+.footerSection h4 {
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+.footerTitle {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  background: linear-gradient(45deg, #ffffff, var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: var(--spacing-md);
+}
+
+.footerDescription {
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--accent-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.workingHours p,
+.contactInfo p {
+  margin: var(--spacing-xs) 0;
+  font-size: var(--font-size-sm);
+  opacity: 0.9;
+}
+
+.workingHoursItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: var(--spacing-sm) 0;
+  padding: var(--spacing-sm);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent-color);
+}
+
+.alwaysOpen {
+  font-weight: 600;
+  color: var(--accent-color);
+  margin-top: var(--spacing-sm);
+  text-align: center;
+  font-style: italic;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: var(--spacing-sm) 0;
+  padding: var(--spacing-xs) 0;
+}
+
+.contactItem a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-normal);
+}
+
+.contactItem a:hover {
+  color: var(--accent-color);
+}
+
+.servicesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.servicesList li {
+  font-size: var(--font-size-sm);
+  margin: var(--spacing-xs) 0;
+  opacity: 0.9;
+  padding: var(--spacing-xs) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.servicesList li:last-child {
+  border-bottom: none;
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.socialLinks {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-size: var(--font-size-sm);
+}
+
+.socialIcons {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.socialIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-xl);
+  text-decoration: none;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.socialIcon svg {
+  width: 24px;
+  height: 24px;
+  z-index: 1;
+  transition: all var(--transition-normal);
+}
+
+.socialIcon::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-normal);
+  z-index: 0;
+}
+
+/* Facebook */
+.facebook {
+  background: linear-gradient(45deg, #1877f2, #42a5f5);
+  color: white;
+}
+
+.facebook:hover {
+  box-shadow: 0 8px 25px rgba(24, 119, 242, 0.4);
+}
+
+/* Instagram */
+.instagram {
+  background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+  color: white;
+}
+
+.instagram:hover {
+  box-shadow: 0 8px 25px rgba(225, 48, 108, 0.4);
+}
+
+/* WhatsApp */
+.whatsapp {
+  background: linear-gradient(45deg, #25d366, #128c7e);
+  color: white;
+}
+
+.whatsapp:hover {
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+}
+
+/* TikTok */
+.tiktok {
+  background: linear-gradient(45deg, #000000, #ff0050);
+  color: white;
+}
+
+.tiktok:hover {
+  box-shadow: 0 8px 25px rgba(255, 0, 80, 0.4);
+}
+
+.copyright {
+  font-size: var(--font-size-xs);
+  opacity: 0.8;
+}
+
+.copyright p {
+  margin: 0;
+}
+
+/* Enhanced Responsive Design */
+@media (max-width: 1024px) {
+  .footer {
+    padding: var(--spacing-xl) 0 var(--spacing-lg) 0;
+  }
+  
+  .footerContent {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .footerContent {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+    text-align: center;
+  }
+  
+  .footerSection {
+    padding: 0 var(--spacing-md);
+  }
+  
+  .footerTitle {
+    font-size: var(--font-size-xl);
+  }
+  
+  .sectionTitle {
+    font-size: var(--font-size-lg);
+  }
+  
+  .workingHoursItem {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-xs);
+  }
+  
+  .contactItem {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .servicesList {
+    text-align: center;
+  }
+  
+  .footerBottom {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    text-align: center;
+    padding-top: var(--spacing-xl);
+  }
+  
+  .socialLinks {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .socialIcons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .footerContent {
+    gap: var(--spacing-lg);
+  }
+  
+  .footerSection {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .footerTitle {
+    font-size: var(--font-size-lg);
+  }
+  
+  .footerDescription {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+  
+  .sectionTitle {
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .workingHours p,
+  .contactInfo p {
+    font-size: 0.8rem;
+  }
+  
+  .workingHoursItem {
+    padding: var(--spacing-xs);
+    font-size: 0.85rem;
+  }
+  
+  .alwaysOpen {
+    font-size: 0.85rem;
+  }
+  
+  .contactItem {
+    font-size: 0.85rem;
+  }
+  
+  .servicesList li {
+    font-size: 0.8rem;
+  }
+  
+  .socialIcon {
+    width: 35px;
+    height: 35px;
+    font-size: var(--font-size-base);
+  }
+  
+  .copyright {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: var(--spacing-md) 0;
+  }
+  
+  .footerContent {
+    gap: var(--spacing-md);
+  }
+  
+  .footerTitle {
+    font-size: var(--font-size-base);
+  }
+  
+  .footerDescription {
+    font-size: 0.75rem;
+  }
+  
+  .sectionTitle {
+    font-size: 0.9rem;
+  }
+  
+  .workingHours p,
+  .contactInfo p {
+    font-size: 0.75rem;
+  }
+  
+  .workingHoursItem {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+  
+  .alwaysOpen {
+    font-size: 0.8rem;
+  }
+  
+  .contactItem {
+    font-size: 0.8rem;
+    padding: 4px 0;
+  }
+  
+  .servicesList li {
+    font-size: 0.75rem;
+    padding: 4px 0;
+  }
+  
+  .socialLinks {
+    gap: var(--spacing-sm);
+    font-size: 0.85rem;
+  }
+  
+  .socialIcon {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+  }
+  
+  .copyright {
+    font-size: 0.65rem;
+  }
+  
+  .footerBottom {
+    padding-top: var(--spacing-md);
+    gap: var(--spacing-md);
+  }
+}
+
+@media (max-width: 375px) {
+  .footerTitle {
+    font-size: 0.95rem;
+  }
+  
+  .footerDescription {
+    font-size: 0.7rem;
+  }
+  
+  .sectionTitle {
+    font-size: 0.85rem;
+  }
+  
+  .workingHoursItem,
+  .contactItem,
+  .servicesList li {
+    font-size: 0.7rem;
+  }
+  
+  .socialIcon {
+    width: 30px;
+    height: 30px;
+  }
+}

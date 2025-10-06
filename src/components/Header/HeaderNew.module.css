@@ -1,0 +1,431 @@
+.header {
+  background: linear-gradient(135deg, 
+    var(--primary-dark) 0%, 
+    var(--primary-color) 30%, 
+    var(--secondary-color) 70%, 
+    var(--accent-color) 100%
+  );
+  color: white;
+  padding: var(--spacing-2xl) 0;
+  position: relative;
+  overflow: hidden;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.05)"/><circle cx="80" cy="40" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="40" cy="80" r="1.5" fill="rgba(255,255,255,0.05)"/><circle cx="90" cy="80" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="10" cy="60" r="1" fill="rgba(255,255,255,0.05)"/></svg>');
+  pointer-events: none;
+  animation: backgroundFloat 20s ease-in-out infinite;
+}
+
+@keyframes backgroundFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-10px) rotate(1deg); }
+  66% { transform: translateY(5px) rotate(-1deg); }
+}
+
+.floatingIcons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floatingIcon {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.6);
+  top: 50%;
+  left: 50%;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-2xl);
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex: 1;
+}
+
+.logoIconContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.2), rgba(255, 215, 0, 0.3));
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.logoIcon {
+  font-size: var(--font-size-4xl);
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+  z-index: 1;
+}
+
+.logoGlow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: var(--radius-full);
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.4) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.logoTextContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.logoText {
+  font-size: var(--font-size-4xl);
+  font-weight: 900;
+  margin: 0;
+  font-family: var(--font-family-accent);
+  background: linear-gradient(45deg, #ffffff, var(--gold-color), #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+}
+
+.logoSubtext {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-top: -5px;
+}
+
+.tagline {
+  text-align: right;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.mainTagline {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  margin: 0;
+  font-family: var(--font-family-primary);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(45deg, #ffffff, var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  cursor: pointer;
+}
+
+.subtitleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+}
+
+.subtitle {
+  font-size: var(--font-size-lg);
+  opacity: 0.95;
+  font-weight: 500;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.decorativeElements {
+  position: relative;
+  margin-top: var(--spacing-2xl);
+}
+
+.decorativeLine {
+  height: 6px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    var(--gold-color) 10%,
+    var(--accent-color) 30%, 
+    var(--secondary-color) 50%, 
+    var(--accent-color) 70%,
+    var(--gold-color) 90%,
+    transparent 100%
+  );
+  border-radius: var(--radius-lg);
+  transform-origin: center;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.decorativeOrbs {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  height: 40px;
+}
+
+.orb {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(circle, var(--gold-color), transparent);
+  border-radius: var(--radius-full);
+  animation: orbFloat 3s ease-in-out infinite;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translateY(0px) scale(1); opacity: 0.8; }
+  50% { transform: translateY(-15px) scale(1.2); opacity: 1; }
+}
+
+/* Enhanced Responsive Design */
+@media (max-width: 1200px) {
+  .header {
+    min-height: 45vh;
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .headerContent {
+    gap: var(--spacing-xl);
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    min-height: 40vh;
+    padding: var(--spacing-xl) 0;
+  }
+  
+  .headerContent {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-xl);
+  }
+  
+  .logo {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .logoText {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .mainTagline {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .tagline {
+    text-align: center;
+  }
+  
+  .subtitleContainer {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    min-height: auto;
+    padding: var(--spacing-xl) 0 var(--spacing-2xl) 0;
+  }
+  
+  .floatingIcons {
+    display: none;
+  }
+  
+  .headerContent {
+    gap: var(--spacing-lg);
+  }
+  
+  .logo {
+    gap: var(--spacing-md);
+  }
+  
+  .logoIconContainer {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .logoIcon {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .logoTextContainer {
+    align-items: center;
+  }
+  
+  .logoText {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+  
+  .logoSubtext {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+  
+  .mainTagline {
+    font-size: 1.5rem;
+  }
+  
+  .subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .decorativeElements {
+    margin-top: var(--spacing-lg);
+  }
+  
+  .decorativeOrbs {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding: var(--spacing-lg) 0 var(--spacing-xl) 0;
+  }
+  
+  .headerContent {
+    gap: var(--spacing-md);
+  }
+  
+  .logoIconContainer {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .logoIcon {
+    font-size: 2rem;
+  }
+  
+  .logoText {
+    font-size: 1.75rem;
+    letter-spacing: 0.5px;
+  }
+  
+  .logoSubtext {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+  }
+  
+  .mainTagline {
+    font-size: 1.35rem;
+    line-height: 1.4;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+  }
+  
+  .decorativeLine {
+    height: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: var(--spacing-md) 0 var(--spacing-lg) 0;
+  }
+  
+  .logoIconContainer {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .logoIcon {
+    font-size: 1.75rem;
+  }
+  
+  .logoText {
+    font-size: 1.5rem;
+    letter-spacing: 0;
+  }
+  
+  .logoSubtext {
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+  }
+  
+  .mainTagline {
+    font-size: 1.2rem;
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .subtitleContainer {
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+  }
+  
+  .subtitle {
+    font-size: 0.85rem;
+  }
+  
+  .decorativeElements {
+    margin-top: var(--spacing-md);
+  }
+  
+  .decorativeLine {
+    height: 3px;
+  }
+}
+
+@media (max-width: 375px) {
+  .header {
+    padding: var(--spacing-sm) 0 var(--spacing-md) 0;
+  }
+  
+  .logoIconContainer {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .logoIcon {
+    font-size: 1.5rem;
+  }
+  
+  .logoText {
+    font-size: 1.3rem;
+  }
+  
+  .logoSubtext {
+    font-size: 0.55rem;
+  }
+  
+  .mainTagline {
+    font-size: 1.1rem;
+  }
+  
+  .subtitle {
+    font-size: 0.8rem;
+  }
+}

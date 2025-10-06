@@ -1,0 +1,779 @@
+{
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "القهوة",
+      "icon": "coffee",
+      "items": [
+        {
+          "id": "turkish-coffee",
+          "name": "قهوة تركي",
+          "price": 30,
+          "available": true,
+          "description": "قهوة تركية أصيلة بنكهة مميزة",
+          "imageUrl": ""
+        },
+        {
+          "id": "coffee-mix",
+          "name": "كوفي ميكس",
+          "price": 30,
+          "available": true,
+          "description": "خليط مميز من القهوة سريعة التحضير",
+          "imageUrl": ""
+        },
+        {
+          "id": "nescafe-black",
+          "name": "نسكافيه بلاك",
+          "price": 30,
+          "available": true,
+          "description": "نسكافيه أسود قوي",
+          "imageUrl": ""
+        },
+        {
+          "id": "french-coffee",
+          "name": "قهوة فرنساوي",
+          "price": 40,
+          "available": true,
+          "description": "قهوة فرنسية مميزة",
+          "imageUrl": ""
+        },
+        {
+          "id": "american-coffee",
+          "name": "أمريكان كوفي",
+          "price": 45,
+          "available": true,
+          "description": "قهوة أمريكية كلاسيكية",
+          "imageUrl": ""
+        },
+        {
+          "id": "latte",
+          "name": "لاتيه",
+          "price": 45,
+          "available": true,
+          "description": "قهوة مع الحليب المبخر",
+          "imageUrl": ""
+        },
+        {
+          "id": "nescafe-milk",
+          "name": "نسكافيه حليب",
+          "price": 45,
+          "available": true,
+          "description": "نسكافيه مع الحليب الكريمي",
+          "imageUrl": ""
+        },
+        {
+          "id": "hazelnut-coffee",
+          "name": "قهوة بندق",
+          "price": 45,
+          "available": true,
+          "description": "قهوة بنكهة البندق الرائعة",
+          "imageUrl": ""
+        },
+        {
+          "id": "cappuccino",
+          "name": "كابتشينو",
+          "price": 50,
+          "available": true,
+          "description": "قهوة إيطالية كلاسيكية",
+          "imageUrl": ""
+        },
+        {
+          "id": "caramel-coffee",
+          "name": "قهوة كراميل",
+          "price": 50,
+          "available": true,
+          "description": "قهوة بنكهة الكراميل الحلوة",
+          "imageUrl": ""
+        },
+        {
+          "id": "mocha",
+          "name": "موكا",
+          "price": 50,
+          "available": true,
+          "description": "قهوة بالشوكولاتة",
+          "imageUrl": ""
+        },
+        {
+          "id": "iced-coffee",
+          "name": "آيس كوفي",
+          "price": 55,
+          "available": true,
+          "description": "قهوة مثلجة منعشة",
+          "imageUrl": ""
+        },
+        {
+          "id": "nutella-coffee",
+          "name": "قهوة نوتيلا",
+          "price": 55,
+          "available": true,
+          "description": "قهوة بنكهة النوتيلا اللذيذة",
+          "imageUrl": ""
+        },
+        {
+          "id": "macchiato",
+          "name": "ميكاتو",
+          "price": 55,
+          "available": true,
+          "description": "قهوة مكياتو إيطالية",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "name": "المشروبات الساخنة",
+      "icon": "cup-soda",
+      "items": [
+        {
+          "id": "tea",
+          "name": "شاي",
+          "price": 20,
+          "available": true,
+          "description": "شاي أحمر تقليدي",
+          "imageUrl": ""
+        },
+        {
+          "id": "anise",
+          "name": "ينسون",
+          "price": 25,
+          "available": true,
+          "description": "مشروب الينسون الدافئ",
+          "imageUrl": ""
+        },
+        {
+          "id": "mint",
+          "name": "نعناع",
+          "price": 25,
+          "available": true,
+          "description": "مشروب النعناع المنعش",
+          "imageUrl": ""
+        },
+        {
+          "id": "green-tea",
+          "name": "شاي أخضر",
+          "price": 25,
+          "available": true,
+          "description": "شاي أخضر صحي",
+          "imageUrl": ""
+        },
+        {
+          "id": "cinnamon",
+          "name": "قرفة",
+          "price": 30,
+          "available": true,
+          "description": "مشروب القرفة الدافئ",
+          "imageUrl": ""
+        },
+        {
+          "id": "lemon",
+          "name": "ليمون",
+          "price": 30,
+          "available": true,
+          "description": "مشروب الليمون الساخن",
+          "imageUrl": ""
+        },
+        {
+          "id": "milk-tea",
+          "name": "شاي حليب",
+          "price": 35,
+          "available": true,
+          "description": "شاي بالحليب الكريمي",
+          "imageUrl": ""
+        },
+        {
+          "id": "karak-tea",
+          "name": "شاي كرك",
+          "price": 40,
+          "available": true,
+          "description": "شاي كرك بالتوابل",
+          "imageUrl": ""
+        },
+        {
+          "id": "hot-cider",
+          "name": "هوت سايدر",
+          "price": 40,
+          "available": true,
+          "description": "عصير التفاح الساخن",
+          "imageUrl": ""
+        },
+        {
+          "id": "sahlab",
+          "name": "سحلب",
+          "price": 45,
+          "available": true,
+          "description": "مشروب السحلب الكريمي",
+          "imageUrl": ""
+        },
+        {
+          "id": "cinnamon-milk",
+          "name": "قرفة حليب",
+          "price": 45,
+          "available": true,
+          "description": "قرفة بالحليب الدافئ",
+          "imageUrl": ""
+        },
+        {
+          "id": "tea-pot-3",
+          "name": "شاي براد (3 أفراد)",
+          "price": 45,
+          "available": true,
+          "description": "إبريق شاي لثلاثة أشخاص",
+          "imageUrl": ""
+        },
+        {
+          "id": "tea-pot-large",
+          "name": "شاي براد كبير",
+          "price": 65,
+          "available": true,
+          "description": "إبريق شاي كبير",
+          "imageUrl": ""
+        },
+        {
+          "id": "hot-oreo",
+          "name": "هوت أوريو",
+          "price": 50,
+          "available": true,
+          "description": "مشروب الأوريو الساخن",
+          "imageUrl": ""
+        },
+        {
+          "id": "sahlab-nuts",
+          "name": "سحلب مكسرات",
+          "price": 50,
+          "available": true,
+          "description": "سحلب بالمكسرات",
+          "imageUrl": ""
+        },
+        {
+          "id": "sahlab-fruits",
+          "name": "سحلب فواكه",
+          "price": 55,
+          "available": true,
+          "description": "سحلب بالفواكه الطازجة",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "name": "المشروبات الباردة",
+      "icon": "glass-water",
+      "items": [
+        {
+          "id": "water-small",
+          "name": "مياه صغيرة",
+          "price": 10,
+          "available": true,
+          "description": "مياه معدنية صغيرة",
+          "imageUrl": ""
+        },
+        {
+          "id": "fayrouz",
+          "name": "فيروز",
+          "price": 20,
+          "available": true,
+          "description": "مشروب فيروز الشعير",
+          "imageUrl": ""
+        },
+        {
+          "id": "sting",
+          "name": "ستينج",
+          "price": 35,
+          "available": true,
+          "description": "مشروب ستينج الطاقة",
+          "imageUrl": ""
+        },
+        {
+          "id": "pepsi",
+          "name": "بيبسي",
+          "price": 40,
+          "available": true,
+          "description": "مشروب بيبسي الغازي",
+          "imageUrl": ""
+        },
+        {
+          "id": "coca-cola",
+          "name": "كوكاكولا",
+          "price": 40,
+          "available": true,
+          "description": "مشروب كوكاكولا الكلاسيكي",
+          "imageUrl": ""
+        },
+        {
+          "id": "seven-up",
+          "name": "سفن اب",
+          "price": 40,
+          "available": true,
+          "description": "مشروب سفن اب الليموني",
+          "imageUrl": ""
+        },
+        {
+          "id": "mirinda",
+          "name": "ميرندا",
+          "price": 40,
+          "available": true,
+          "description": "مشروب ميرندا البرتقالي",
+          "imageUrl": ""
+        },
+        {
+          "id": "schweppes",
+          "name": "شويبس",
+          "price": 40,
+          "available": true,
+          "description": "مشروب شويبس الغازي",
+          "imageUrl": ""
+        },
+        {
+          "id": "dew",
+          "name": "ديو",
+          "price": 40,
+          "available": true,
+          "description": "مشروب ديو الليموني",
+          "imageUrl": ""
+        },
+        {
+          "id": "volt",
+          "name": "فولت",
+          "price": 40,
+          "available": true,
+          "description": "مشروب فولت الطاقة",
+          "imageUrl": ""
+        },
+        {
+          "id": "water-large",
+          "name": "مياه كبيرة",
+          "price": 40,
+          "available": true,
+          "description": "مياه معدنية كبيرة",
+          "imageUrl": ""
+        },
+        {
+          "id": "beril",
+          "name": "بيريل",
+          "price": 45,
+          "available": true,
+          "description": "مشروب بيريل الطبيعي",
+          "imageUrl": ""
+        },
+        {
+          "id": "red-bull",
+          "name": "ريد بول",
+          "price": 75,
+          "available": true,
+          "description": "مشروب ريد بول للطاقة",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "milkshakes",
+      "name": "ميلك شيك",
+      "icon": "ice-cream-cone",
+      "items": [
+        {
+          "id": "oreo-shake",
+          "name": "ميلك شيك أوريو",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بنكهة الأوريو",
+          "imageUrl": ""
+        },
+        {
+          "id": "vanilla-shake",
+          "name": "ميلك شيك فانيليا",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بنكهة الفانيليا",
+          "imageUrl": ""
+        },
+        {
+          "id": "chocolate-shake",
+          "name": "ميلك شيك شوكولاتة",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بالشوكولاتة",
+          "imageUrl": ""
+        },
+        {
+          "id": "strawberry-shake",
+          "name": "ميلك شيك فراولة",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بالفراولة الطازجة",
+          "imageUrl": ""
+        },
+        {
+          "id": "mango-shake",
+          "name": "ميلك شيك مانجو",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بالمانجو الطبيعي",
+          "imageUrl": ""
+        },
+        {
+          "id": "caramel-shake",
+          "name": "ميلك شيك كراميل",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بالكراميل الحلو",
+          "imageUrl": ""
+        },
+        {
+          "id": "twinkies-shake",
+          "name": "ميلك شيك توينكيز",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بنكهة التوينكيز",
+          "imageUrl": ""
+        },
+        {
+          "id": "hazelnut-shake",
+          "name": "ميلك شيك بندق",
+          "price": 55,
+          "available": true,
+          "description": "ميلك شيك بالبندق الطبيعي",
+          "imageUrl": ""
+        },
+        {
+          "id": "snickers-shake",
+          "name": "ميلك شيك سنيكرز",
+          "price": 65,
+          "available": true,
+          "description": "ميلك شيك بنكهة السنيكرز",
+          "imageUrl": ""
+        },
+        {
+          "id": "kitkat-shake",
+          "name": "ميلك شيك كيت كات",
+          "price": 70,
+          "available": true,
+          "description": "ميلك شيك بنكهة الكيت كات",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "smoothies",
+      "name": "السموزي",
+      "icon": "grape",
+      "items": [
+        {
+          "id": "lemon-mint-smoothie",
+          "name": "سموزي ليمون نعناع",
+          "price": 45,
+          "available": true,
+          "description": "سموزي منعش بالليمون والنعناع",
+          "imageUrl": ""
+        },
+        {
+          "id": "cantaloupe-smoothie",
+          "name": "سموزي كانتلوب",
+          "price": 50,
+          "available": true,
+          "description": "سموزي الكانتلوب الطبيعي",
+          "imageUrl": ""
+        },
+        {
+          "id": "watermelon-smoothie",
+          "name": "سموزي بطيخ",
+          "price": 50,
+          "available": true,
+          "description": "سموزي البطيخ الأحمر المنعش",
+          "imageUrl": ""
+        },
+        {
+          "id": "strawberry-smoothie",
+          "name": "سموزي فراولة",
+          "price": 50,
+          "available": true,
+          "description": "سموزي الفراولة الطازجة",
+          "imageUrl": ""
+        },
+        {
+          "id": "peach-smoothie",
+          "name": "سموزي خوخ",
+          "price": 50,
+          "available": true,
+          "description": "سموزي الخوخ الطبيعي",
+          "imageUrl": ""
+        },
+        {
+          "id": "orange-smoothie",
+          "name": "سموزي برتقال",
+          "price": 50,
+          "available": true,
+          "description": "سموزي البرتقال الطازج",
+          "imageUrl": ""
+        },
+        {
+          "id": "mango-smoothie",
+          "name": "سموزي مانجو",
+          "price": 55,
+          "available": true,
+          "description": "سموزي المانجو الاستوائي",
+          "imageUrl": ""
+        },
+        {
+          "id": "blueberry-smoothie",
+          "name": "سموزي بلوبري",
+          "price": 55,
+          "available": true,
+          "description": "سموزي التوت الأزرق الغني",
+          "imageUrl": ""
+        },
+        {
+          "id": "blue-raspberry-smoothie",
+          "name": "سموزي بلو رازبري",
+          "price": 55,
+          "available": true,
+          "description": "سموزي التوت الأزرق الحامض",
+          "imageUrl": ""
+        },
+        {
+          "id": "kiwi-smoothie",
+          "name": "سموزي كيوي",
+          "price": 55,
+          "available": true,
+          "description": "سموزي الكيوي الحامض الحلو",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "name": "الكوكتيلات",
+      "icon": "martini",
+      "items": [
+        {
+          "id": "iced-tea",
+          "name": "آي تي",
+          "price": 40,
+          "available": true,
+          "description": "شاي مثلج منعش",
+          "imageUrl": ""
+        },
+        {
+          "id": "lemon-mojito",
+          "name": "موري ليمون",
+          "price": 50,
+          "available": true,
+          "description": "موخيتو بالليمون الطازج",
+          "imageUrl": ""
+        },
+        {
+          "id": "pink-lemon",
+          "name": "بينك ليمون",
+          "price": 50,
+          "available": true,
+          "description": "مشروب الليمون الوردي",
+          "imageUrl": ""
+        },
+        {
+          "id": "ice-berry",
+          "name": "آيس بيري",
+          "price": 50,
+          "available": true,
+          "description": "مشروب التوت المثلج",
+          "imageUrl": ""
+        },
+        {
+          "id": "fairy-passion",
+          "name": "فيري باشون",
+          "price": 50,
+          "available": true,
+          "description": "مشروب الباشن فروت السحري",
+          "imageUrl": ""
+        },
+        {
+          "id": "mint-mojito",
+          "name": "موخيتو نعناع",
+          "price": 54,
+          "available": true,
+          "description": "موخيتو كلاسيكي بالنعناع",
+          "imageUrl": ""
+        },
+        {
+          "id": "passion-mojito",
+          "name": "موخيتو باشون",
+          "price": 55,
+          "available": true,
+          "description": "موخيتو بالباشن فروت",
+          "imageUrl": ""
+        },
+        {
+          "id": "strawberry-mojito",
+          "name": "موخيتو فراولة",
+          "price": 55,
+          "available": true,
+          "description": "موخيتو بالفراولة الطازجة",
+          "imageUrl": ""
+        },
+        {
+          "id": "kiwi-mango",
+          "name": "كيوي مانجو",
+          "price": 95,
+          "available": true,
+          "description": "مشروب الكيوي والمانجو المميز",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "desserts-food",
+      "name": "الحلويات والمأكولات",
+      "icon": "cake-slice",
+      "items": [
+        {
+          "id": "indomie-vegetables",
+          "name": "إندومي خضار",
+          "price": 30,
+          "available": true,
+          "description": "إندومي بالخضار الطازجة",
+          "imageUrl": ""
+        },
+        {
+          "id": "indomie-meat",
+          "name": "إندومي لحمة",
+          "price": 30,
+          "available": true,
+          "description": "إندومي باللحم المفروم",
+          "imageUrl": ""
+        },
+        {
+          "id": "chocolate-cake",
+          "name": "شوكولات كيك",
+          "price": 55,
+          "available": true,
+          "description": "كيكة الشوكولاتة الغنية",
+          "imageUrl": ""
+        },
+        {
+          "id": "fruit-salad",
+          "name": "فروت سلاط",
+          "price": 65,
+          "available": true,
+          "description": "سلطة فواكه طازجة ومتنوعة",
+          "imageUrl": ""
+        },
+        {
+          "id": "cheesecake",
+          "name": "تشيز كيك",
+          "price": 70,
+          "available": true,
+          "description": "كيكة الجبن الكريمية اللذيذة",
+          "imageUrl": ""
+        },
+        {
+          "id": "waffle",
+          "name": "وافل",
+          "price": 70,
+          "available": true,
+          "description": "وافل مقرمش بالطبقات الحلوة",
+          "imageUrl": ""
+        },
+        {
+          "id": "brownies",
+          "name": "براونيز",
+          "price": 75,
+          "available": true,
+          "description": "براونيز الشوكولاتة الكثيفة",
+          "imageUrl": ""
+        },
+        {
+          "id": "molten-cake",
+          "name": "مولتن كيك",
+          "price": 80,
+          "available": true,
+          "description": "كيكة الشوكولاتة المنصهرة",
+          "imageUrl": ""
+        },
+        {
+          "id": "fruit-salad-special",
+          "name": "فروت سلاط سبيشيل",
+          "price": 80,
+          "available": true,
+          "description": "سلطة فواكه مميزة بالإضافات الخاصة",
+          "imageUrl": ""
+        },
+        {
+          "id": "fruit-salad-ice-cream",
+          "name": "فروت سلاط آيس كريم",
+          "price": 95,
+          "available": true,
+          "description": "سلطة فواكه مع الآيس كريم",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "shisha",
+      "name": "الشيشة",
+      "icon": "wind",
+      "items": [
+        {
+          "id": "medical-coal",
+          "name": "فحم طبي",
+          "price": 10,
+          "available": true,
+          "description": "فحم طبي عالي الجودة",
+          "imageUrl": ""
+        },
+        {
+          "id": "regular-shisha",
+          "name": "شيشة عادية (قص/سلوم)",
+          "price": 15,
+          "available": true,
+          "description": "شيشة تقليدية بنكهات مختارة",
+          "imageUrl": ""
+        },
+        {
+          "id": "fruit-shisha",
+          "name": "شيشة فواكه",
+          "price": 70,
+          "available": true,
+          "description": "شيشة بنكهات الفواكه الطبيعية",
+          "imageUrl": ""
+        },
+        {
+          "id": "premium-shisha",
+          "name": "شيشة فاخرة",
+          "price": 85,
+          "available": true,
+          "description": "شيشة فاخرة بنكهات مميزة",
+          "imageUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "playstation",
+      "name": "البلايستيشن",
+      "icon": "gamepad-2",
+      "items": [
+        {
+          "id": "single-hour",
+          "name": "ساعة فردي",
+          "price": 55,
+          "available": true,
+          "description": "ساعة لعب فردي على البلايستيشن",
+          "imageUrl": ""
+        },
+        {
+          "id": "multi-hour",
+          "name": "ساعة مالتي",
+          "price": 65,
+          "available": true,
+          "description": "ساعة لعب جماعي على البلايستيشن",
+          "imageUrl": ""
+        },
+        {
+          "id": "three-hours-offer",
+          "name": "عرض 3 ساعات",
+          "price": 130,
+          "available": true,
+          "description": "عرض خاص لثلاث ساعات لعب",
+          "imageUrl": ""
+        }
+      ]
+    }
+  ]
+}

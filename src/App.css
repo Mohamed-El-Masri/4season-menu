@@ -1,0 +1,104 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Smooth scrolling */
+.app {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal scroll on mobile */
+.app {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Fix for mobile viewport height */
+@supports (-webkit-touch-callout: none) {
+  .app {
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Loading state */
+.app-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+/* Responsive container adjustments */
+@media (max-width: 768px) {
+  .app {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    font-size: 13px;
+  }
+  
+  /* Optimize touch targets */
+  button, 
+  a, 
+  [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Landscape mode optimizations for mobile */
+@media (max-width: 896px) and (orientation: landscape) {
+  .app {
+    font-size: 12px;
+  }
+  
+  /* Reduce vertical spacing in landscape */
+  section,
+  header,
+  footer {
+    padding-top: calc(var(--spacing-md) * 0.7);
+    padding-bottom: calc(var(--spacing-md) * 0.7);
+  }
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .app {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .app * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support (future) */
+@media (prefers-color-scheme: dark) {
+  /* Will be implemented later */
+}
+
+/* Print styles */
+@media print {
+  .app {
+    background: white;
+  }
+  
+  header,
+  footer {
+    page-break-inside: avoid;
+  }
+}
